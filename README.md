@@ -29,10 +29,11 @@
 
 Get the newest version from the **[Releases page](https://github.com/5H41L3N/revisionhub-releases/releases/latest)** and pick the file for your computer:
 
+
 | Computer | File to download | Works on |
 | --- | --- | --- |
 | <img src="https://cdn.simpleicons.org/apple/1F2937" width="14" /> **Mac** | `RevisionHub-<version>-mac.dmg` | Apple silicon and Intel Macs |
-| <img src="https://cdn.simpleicons.org/windows11/0078D4" width="14" /> **Windows** | `RevisionHub-<version>-win-setup.exe` | Windows 10 and 11, 64-bit |
+| <img src="https://api.iconify.design/devicon/windows11.svg" width="14" /> **Windows** | `RevisionHub-<version>-win-setup.exe` | Windows 10 and 11, 64-bit |
 
 You don't need the other files on the release (`.zip`, `.blockmap`, `.yml`). The app uses them to update itself.
 
@@ -128,6 +129,12 @@ The desktop app is the full RevisionHub site in its own window. Sign in with the
 - **Offline?** The app shows a page with a Retry button and tries again every 15 seconds.
 
 ## FAQ
+
+<details>
+<summary><strong>I don't have an account</strong></summary>
+<br />
+Send us an email at <a href="mailto:hi@kayanshah.com">hi@kayanshah.com</a>.
+</details>
 
 <details>
 <summary><strong>Is it free?</strong></summary>

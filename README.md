@@ -37,6 +37,22 @@ Get the newest version from the **[Releases page](https://github.com/5H41L3N/rev
 
 You don't need the other files on the release (`.zip`, `.blockmap`, `.yml`). The app uses them to update itself.
 
+## Which one do I download?
+
+Pick your operating system. Not sure what you have? Look for the Apple logo (Mac) or the Windows logo (Windows) on your computer or its start menu.
+
+| If you use | Download | Check |
+| --- | --- | --- |
+| **A Mac** (MacBook, iMac, Mac mini) | `RevisionHub-<version>-mac.dmg` | Same file for every Mac, new or old. You don't need to know whether it's Apple silicon or Intel. |
+| **Windows 10 or 11** (laptop or desktop) | `RevisionHub-<version>-win-setup.exe` | Works on 64-bit Windows, which is nearly every PC. To check, open **Settings → System → About** and look for "64-bit operating system". Windows on ARM works too. |
+| **Windows 7, 8 or 8.1** | Not supported | Use the website below. |
+| **Linux or Chromebook** | No download | Use the website below. |
+| **iPhone, iPad or Android** | No download | Use the website below, then **Share → Add to Home Screen** (iPhone, iPad) or **Install app** (Android) to get an icon like an app. |
+
+**No app for your device?** RevisionHub works the same in any browser at **[revision.shailen-patel.com](https://revision.shailen-patel.com)**, with the same account and progress.
+
+Only download the `.dmg` or the `-setup.exe`. The other files on the release (`.zip`, `.blockmap`, `.yml`) are for the app's updates, not for you.
+
 ## Install
 
 <details open>

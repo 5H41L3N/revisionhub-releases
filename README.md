@@ -178,7 +178,7 @@ Use <strong>Send feedback</strong> in the app's sidebar and tell us what happene
 
 ## About this repository
 
-This repository only holds the installers. RevisionHub's source code is private; each change to it builds a new Mac and Windows version and publishes it here automatically.
+This repository only holds the installers. RevisionHub's source code is private; a new Mac and Windows version is built and published here when the app itself changes. Changes to the RevisionHub site show up in the app without an update.
 
 ---
 
